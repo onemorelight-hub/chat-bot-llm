@@ -1,0 +1,72 @@
+2025-08-03 13:09:58,929 ERROR __main__ Failed to load LLM: Model file not found at models/tinyllama-1.1b.Q4_K_M.gguf
+2025-08-03 13:09:59,209 WARNING tensorflow From C:\Users\Admin\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-08-03 13:18:04,633 INFO __main__ LLM loaded successfully.
+2025-08-03 13:18:04,921 WARNING tensorflow From C:\Users\Admin\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-08-03 13:18:47,171 INFO __main__ Processing file type: pdf
+2025-08-03 13:18:47,483 INFO src.file_loader PDF file read successfully. Extracted 70623 characters.
+2025-08-03 13:18:47,483 INFO src.text_processor Created 97 chunks from text.
+2025-08-03 13:18:47,499 INFO sentence_transformers.SentenceTransformer Use pytorch device_name: cpu
+2025-08-03 13:18:47,499 INFO sentence_transformers.SentenceTransformer Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+2025-08-03 13:18:52,527 WARNING huggingface_hub.file_download Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-03 13:18:59,140 ERROR src.text_processor Error building index: (MaxRetryError("HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Max retries exceeded with url: /xet-bridge-us/621ffdc136468d709f180292/5cea4a60e83f0c670feb8ee945ead17e0862c3bae24519973cfb66c13957e6ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cas%2F20250803%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250803T072935Z&X-Amz-Expires=3600&X-Amz-Signature=bc72bd0f1b82d683d2d47db68f0893d6e88246ec0c2394bf2113259b91199a60&X-Amz-SignedHeaders=host&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.safetensors%3B+filename%3D%22model.safetensors%22%3B&x-id=GetObject&Expires=1754209775&Policy=eyJTdGF0ZW1lbnQiOlt7IkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc1NDIwOTc3NX19LCJSZXNvdXJjZSI6Imh0dHBzOi8vY2FzLWJyaWRnZS54ZXRodWIuaGYuY28veGV0LWJyaWRnZS11cy82MjFmZmRjMTM2NDY4ZDcwOWYxODAyOTIvNWNlYTRhNjBlODNmMGM2NzBmZWI4ZWU5NDVlYWQxN2UwODYyYzNiYWUyNDUxOTk3M2NmYjY2YzEzOTU3ZTZlZioifV19&Signature=a9LWB2HSB2MBd-qo9KEiBh37f73QHten5MFZEYvxSoaHQXgFZHA1FyagsZ4el5npBydAlHApPNr24TAyYTZWM87aUsRybolNv40fe5J0JeJUBLI7y3WHGcApGr~jA-fk8hPz9mZjl9XUjT7YOxzRiwgYDWYt5XMIyE2coznIlsZ2m9Dzuj5zqkgOVbCTg9vI1YCPOjkuvlpZB8ciBD3rqcRewcHjuJMLWc6wsUhxYgi6k~FXeLd4ST6EEEUsR7Zn6aDAaXQq8~8htIPKsO6vvJEqfjZUexBInXAWANURc-u-Qj~DMGC2E8GOTIoaouMHIm7fVLsgXOAvSi~NoYGPFg__&Key-Pair-Id=K2L8F4GPSG1IFC (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)')))"), '(Request ID: a1fb43a7-29fe-4397-ba21-3a747f193776)')
+2025-08-03 13:18:59,140 ERROR __main__ Error processing file: (MaxRetryError("HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Max retries exceeded with url: /xet-bridge-us/621ffdc136468d709f180292/5cea4a60e83f0c670feb8ee945ead17e0862c3bae24519973cfb66c13957e6ef?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cas%2F20250803%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20250803T072935Z&X-Amz-Expires=3600&X-Amz-Signature=bc72bd0f1b82d683d2d47db68f0893d6e88246ec0c2394bf2113259b91199a60&X-Amz-SignedHeaders=host&X-Xet-Cas-Uid=public&response-content-disposition=inline%3B+filename*%3DUTF-8%27%27model.safetensors%3B+filename%3D%22model.safetensors%22%3B&x-id=GetObject&Expires=1754209775&Policy=eyJTdGF0ZW1lbnQiOlt7IkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc1NDIwOTc3NX19LCJSZXNvdXJjZSI6Imh0dHBzOi8vY2FzLWJyaWRnZS54ZXRodWIuaGYuY28veGV0LWJyaWRnZS11cy82MjFmZmRjMTM2NDY4ZDcwOWYxODAyOTIvNWNlYTRhNjBlODNmMGM2NzBmZWI4ZWU5NDVlYWQxN2UwODYyYzNiYWUyNDUxOTk3M2NmYjY2YzEzOTU3ZTZlZioifV19&Signature=a9LWB2HSB2MBd-qo9KEiBh37f73QHten5MFZEYvxSoaHQXgFZHA1FyagsZ4el5npBydAlHApPNr24TAyYTZWM87aUsRybolNv40fe5J0JeJUBLI7y3WHGcApGr~jA-fk8hPz9mZjl9XUjT7YOxzRiwgYDWYt5XMIyE2coznIlsZ2m9Dzuj5zqkgOVbCTg9vI1YCPOjkuvlpZB8ciBD3rqcRewcHjuJMLWc6wsUhxYgi6k~FXeLd4ST6EEEUsR7Zn6aDAaXQq8~8htIPKsO6vvJEqfjZUexBInXAWANURc-u-Qj~DMGC2E8GOTIoaouMHIm7fVLsgXOAvSi~NoYGPFg__&Key-Pair-Id=K2L8F4GPSG1IFC (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)')))"), '(Request ID: a1fb43a7-29fe-4397-ba21-3a747f193776)')
+2025-08-03 13:20:04,153 INFO __main__ Processing file type: pdf
+2025-08-03 13:20:04,600 INFO src.file_loader PDF file read successfully. Extracted 70623 characters.
+2025-08-03 13:20:04,603 INFO src.text_processor Created 97 chunks from text.
+2025-08-03 13:20:04,613 INFO sentence_transformers.SentenceTransformer Use pytorch device_name: cpu
+2025-08-03 13:20:04,613 INFO sentence_transformers.SentenceTransformer Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+2025-08-03 13:20:07,034 WARNING huggingface_hub.file_download Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-08-03 13:20:35,836 WARNING huggingface_hub.file_download Error while downloading from https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2/resolve/main/model.safetensors: HTTPSConnectionPool(host='cas-bridge.xethub.hf.co', port=443): Read timed out.
+Trying to resume download...
+2025-08-03 13:21:07,586 INFO src.text_processor FAISS index built with 97 embeddings.
+2025-08-03 13:21:07,954 INFO src.cache_manager Cache saved to cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:22:27,491 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:22:27,581 ERROR src.llm_handler Error generating answer: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:22:27,583 ERROR __main__ Error processing question: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:25:08,792 INFO __main__ LLM loaded successfully.
+2025-08-03 13:25:09,068 WARNING tensorflow From C:\Users\Admin\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-08-03 13:25:28,004 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:25:55,512 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:25:55,593 ERROR src.llm_handler Error generating answer: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:25:55,595 ERROR __main__ Error processing question: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:27:08,182 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:27:08,219 ERROR src.llm_handler Error generating answer: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:27:08,221 ERROR __main__ Error processing question: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:27:35,644 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:27:40,527 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:27:40,567 ERROR src.llm_handler Error generating answer: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:27:40,568 ERROR __main__ Error processing question: '>' not supported between instances of 'int' and 'method'
+2025-08-03 13:40:38,073 INFO __main__ LLM loaded successfully.
+2025-08-03 13:40:38,404 WARNING tensorflow From C:\Users\Admin\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-08-03 13:40:50,584 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:41:08,293 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:42:19,163 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:42:19,163 INFO __main__ Response time: 70.87 seconds
+2025-08-03 13:44:25,070 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:44:46,847 WARNING src.llm_handler Answer may contain information not grounded in context.
+2025-08-03 13:44:46,848 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:44:46,849 INFO __main__ Response time: 21.77 seconds
+2025-08-03 13:45:55,991 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:46:27,627 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:46:27,628 INFO __main__ Response time: 31.63 seconds
+2025-08-03 13:47:24,858 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:47:55,985 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:47:55,985 INFO __main__ Response time: 31.12 seconds
+2025-08-03 13:50:51,079 INFO __main__ LLM loaded successfully.
+2025-08-03 13:50:51,353 WARNING tensorflow From C:\Users\Admin\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+2025-08-03 13:51:06,936 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:51:32,557 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:51:50,810 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:51:50,810 INFO __main__ Response time: 18.25 seconds
+2025-08-03 13:52:47,013 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:53:04,460 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:53:04,461 INFO __main__ Response time: 17.44 seconds
+2025-08-03 13:53:55,273 INFO src.cache_manager Cache loaded from cache\Java-Interview-Questions.pdf_cache.pkl
+2025-08-03 13:54:10,053 WARNING src.llm_handler Answer may contain information not grounded in context.
+2025-08-03 13:54:10,053 INFO src.llm_handler Answer generated successfully.
+2025-08-03 13:54:10,055 INFO __main__ Response time: 14.78 seconds

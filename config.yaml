@@ -1,0 +1,24 @@
+app:
+  title: "📚 Enterprise Story Chatbot"
+  max_file_size_mb: 10
+  supported_file_types: ["pdf", "txt", "docx"]
+
+embedding:
+  model_name: "all-MiniLM-L12-v2"  # Smaller model for speed
+  chunk_size: 200
+  chunk_overlap: 50
+  top_k: 1
+  max_context_tokens: 1500
+
+llm:
+  model_path: "models/tinyllama-1.1b-chat-v1.0.Q5_K_M.gguf"  
+  context_window: 2048
+  max_tokens: 200
+
+cache:
+  directory: "cache"
+  max_size_mb: 1000
+
+logging:
+  level: "INFO"
+  file: "logs/app.log"

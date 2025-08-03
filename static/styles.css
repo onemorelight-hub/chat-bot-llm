@@ -1,0 +1,49 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f6f5;
+}
+.stApp {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+h1 {
+    color: #1a3c34;
+    font-size: 2.5em;
+    text-align: center;
+    padding: 20px 0;
+}
+.stFileUploader > div > div {
+    background-color: #e6f3ff;
+    border: 2px dashed #4a90e2;
+    border-radius: 8px;
+    padding: 10px;
+}
+.stChatMessage {
+    border-radius: 8px;
+    padding: 10px;
+    margin: 5px 0;
+}
+.stChatMessage[data-testid="chatAvatarIcon-user"] {
+    background-color: #e6f3ff;
+}
+.stChatMessage[data-testid="chatAvatarIcon-assistant"] {
+    background-color: #f0f0f0;
+}
+.stButton > button {
+    background-color: #4a90e2;
+    color: white;
+    border-radius: 5px;
+    padding: 8px 16px;
+}
+.stSidebar {
+    background-color: #1a3c34;
+    color: white;
+}
+.stSidebar .stSelectbox, .stSidebar .stNumberInput {
+    background-color: #2a4b44;
+    color: white;
+    border-radius: 5px;
+}
